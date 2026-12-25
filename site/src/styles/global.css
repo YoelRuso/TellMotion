@@ -278,6 +278,7 @@ dialog.modal::backdrop { background: rgba(3, 3, 8, 0.75); backdrop-filter: blur(
 footer { padding: 48px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
 footer a:hover { color: var(--text); }
+footer .author { text-decoration: underline; text-underline-offset: 3px; }
 footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 
 /* ---------- reveal + motion preferences ---------- */

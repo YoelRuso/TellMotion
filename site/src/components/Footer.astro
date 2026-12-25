@@ -1,9 +1,9 @@
 ---
-import {GITHUB_URL, NAME} from '../config';
+import {AUTHOR, AUTHOR_URL, GITHUB_URL, NAME} from '../config';
 ---
 <footer>
   <div class="wrap">
-    <div>© {new Date().getFullYear()} {NAME} · Code MIT · Themes CC BY 4.0</div>
+    <div>© {new Date().getFullYear()} {NAME} · Code MIT · Themes CC BY 4.0 · Made by <a class="author" href={AUTHOR_URL}>{AUTHOR}</a></div>
     <nav aria-label="Footer">
       <a href="#how">How it works</a>
       <a href="#themes">Themes</a>

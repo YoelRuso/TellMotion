@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import {DESCRIPTION, FONTS_URL, NAME, TAGLINE} from '../config';
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/'; // always ends with a slash (Astro omits it for a sub-path base)
+const url = new URL(base, Astro.site).href;
 const title = `${NAME} — ${TAGLINE}`;
 ---
 <!doctype html>
@@ -15,6 +16,8 @@ const title = `${NAME} — ${TAGLINE}`;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={DESCRIPTION} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <link rel="canonical" href={url} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
