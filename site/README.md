@@ -21,7 +21,7 @@ Those generated files are git-ignored.
 - Look and feel: `src/styles/global.css` (design tokens at the top).
 
 ## Deploy to GitHub Pages
-The workflow in `.github/workflows/deploy-site.yml` builds and publishes on every push to `main`. In the repository settings enable **Pages → Source: GitHub Actions**. For a project page the base path is set automatically (`/<repo>`); for a custom domain set `BASE_PATH=/` and `SITE_URL`.
+The workflow in `.github/workflows/deploy-site.yml` builds and publishes on every push to `main`. In the repository settings enable **Pages → Source: GitHub Actions**. The address and base path come from those same settings, for a project page (`/<repo>/`) and for a custom domain alike. After changing the domain, run the workflow by hand.
 
 ## Examples section
 The three example cards are placeholders ("Coming soon"). When `examples/` has rendered videos, replace the thumbnail with a `<video>` in `src/components/Examples.astro`.

@@ -4,6 +4,9 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 ## [Unreleased]
 
+### Changed
+- Website: it can be served from a custom domain, has a canonical address and links to its author.
+
 ## [0.3.0] - 2026-11-03
 
 ### Added
